@@ -1,0 +1,75 @@
+{
+  "profile": {
+    "name": "Gabriela Natalie Manies",
+    "title": "Frontend Developer",
+    "email": "gabriela.manies@email.com",
+    "phone": "+62 812-3456-7890",
+    "location": "Manado, North Sulawesi",
+    "bio": "I am a disciplined and resilient developer who loves creating clean, elegant, and functional web experiences. I focus on precision, structure, and clarity in everything I build. Outside of coding, I analyze strategies in movies, think deeply about human behavior, and often observe patterns the way I do in cybersecurity. I value professionalism, calmness, and working silently without needing attention. I’m also passionate about learning, especially anything related to technology, psychology, and cyber investigations. My goal is simple — to keep improving every day while staying grounded, focused, and purpose-driven.",
+    "avatar": "https://ui-avatars.com/api/?name=Gabriela+Natalie+Manies&size=200&background=000000&color=ffffff&bold=true",
+    "social": {
+    "github": "https://github.com/gabrielamanies",
+    "linkedin": "https://linkedin.com/in/gabrielamanies"
+    }
+  },
+
+  "experiences": [
+    {
+      "id": 1,
+      "company": "Digital Creative Studio",
+      "position": "Frontend Developer",
+      "period": "2023 - Present",
+      "description": "Creating responsive web applications with modern frameworks."
+    },
+    {
+      "id": 2,
+      "company": "MSIB Studi Independen Batch 7",
+      "position": "AI",
+      "period": "2024 - 2025",
+      "description":"Worked with real datasets using Python and Google Colab. Focused on AI fundamentals, data preprocessing, model training, and evaluation. Developed analytical thinking and learned how to present insights clearly. Also gained experience in documentation, teamwork, and managing deadlines while balancing academic responsibilities."
+    }
+  ],
+
+  "education": [
+    {
+      "id": 1,
+      "institution": "Universitas Klabat",
+      "degree": "Bachelor of Computer Science",
+      "period": "2022-2026",
+      "gpa": "3.85/4.0"
+    }
+  ],
+
+  "skills": [
+    { "id": 1, "name": "React.js", "level": 92 },
+    { "id": 2, "name": "JavaScript", "level": 88 },
+    { "id": 3, "name": "HTML & CSS", "level": 95 },
+    { "id": 4, "name": "UI/UX Fundamentals", "level": 80 },
+    { "id": 5, "name": "Cybersecurity Basics", "level": 70 },
+    { "id": 7, "name": "Problem Solving & Logical Thinking", "level": 90 }
+  ],
+
+  "projects": [
+    {
+      "id": 1,
+      "title": "Unklab Cafetaria Website",
+      "description": "A modern and responsive online catalog for the university cafeteria.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "title": "Business Process Engineering — KFC Case Study",
+      "description": "Mapped, analyzed, and optimized business processes following IEEE format documentation.",
+      "technologies": ["Business Process Modeling", "Flowcharts", "Analysis"],
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "title": "Portfolio Website (React)",
+      "description": "Personal portfolio built with React, custom CSS, and JSON server integration.",
+      "technologies": ["React.js", "CSS", "JSON Server"],
+      "link": "#"
+    }
+  ]
+}
